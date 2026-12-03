@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Hero from "@/components/hero";
+import YoutubeVideo from "@/components/youtube-video";
 import VisiMisi from "@/components/visi-misi";
 import TentangKami from "@/components/tentang-kami";
 import Kegiatan from "@/components/kegiatan";
@@ -26,6 +27,7 @@ export default function Home() {
       <VisiMisi />
       <TentangKami />
       <Kegiatan />
+      <YoutubeVideo />
       <Berita />
       <Pengumuman />
       <Kontak />
