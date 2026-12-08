@@ -26,8 +26,8 @@ export default function Home() {
       <Hero />
       <VisiMisi />
       <TentangKami />
-      <Kegiatan />
       <YoutubeVideo />
+      <Kegiatan />
       <Berita />
       <Pengumuman />
       <Kontak />
